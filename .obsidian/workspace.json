@@ -36,6 +36,20 @@
             }
           },
           {
+            "id": "707adab3b4aa46d4",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Untitled 8.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Untitled 8"
+            }
+          },
+          {
             "id": "230a9f66f625291c",
             "type": "leaf",
             "state": {
@@ -64,7 +78,7 @@
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -123,8 +137,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200,
-    "collapsed": true
+    "width": 200
   },
   "right": {
     "id": "79bb598b503bbb39",
@@ -218,10 +231,11 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "99f2ac63f038e743",
+  "active": "707adab3b4aa46d4",
   "lastOpenFiles": [
-    "Logins.md",
     "Musings in a season of renewal.md",
+    "Untitled 8.md",
+    "Logins.md",
     "Untitled 7.md",
     "Graham King.md",
     "Walking Effectively with the Lord Part 2.md",
@@ -246,7 +260,6 @@
     "Untitled 2.md",
     "Untitled 1.md",
     "Positions for Fortifying our State of Community Cohesion.md",
-    "Accelerating Our Journey into Fullness in Christ.md",
     "14-07-24.md~"
   ]
 }
